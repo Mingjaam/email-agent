@@ -1,0 +1,9 @@
+python-dotenv
+pydantic
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+langchain-core
+langchain-openai
+langchain-ollama
+langchain-community
